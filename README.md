@@ -33,32 +33,3 @@ The real vision is **learning as a community**. A student who masters a math ski
 ## What I work with
 
 I've built strong foundations in how AI agents work, in the web ecosystem, and in how each part of a system fits together.
-
-**Languages**
-
-<p>
-  <img src="assets/chips/python.svg" height="34" alt="Python">
-  <img src="assets/chips/typescript.svg" height="34" alt="TypeScript">
-  <img src="assets/chips/javascript.svg" height="34" alt="JavaScript">
-  <img src="assets/chips/php.svg" height="34" alt="PHP">
-  <img src="assets/chips/powershell.svg" height="34" alt="PowerShell">
-</p>
-
-**Web and mobile**
-
-<p>
-  <img src="assets/chips/react.svg" height="34" alt="React">
-  <img src="assets/chips/nextjs.svg" height="34" alt="Next.js">
-  <img src="assets/chips/angular.svg" height="34" alt="Angular">
-  <img src="assets/chips/react-native.svg" height="34" alt="React Native">
-  <img src="assets/chips/ionic.svg" height="34" alt="Ionic">
-</p>
-
-**Backend**
-
-<p>
-  <img src="assets/chips/fastapi.svg" height="34" alt="FastAPI">
-  <img src="assets/chips/laravel.svg" height="34" alt="Laravel">
-  <img src="assets/chips/nestjs.svg" height="34" alt="NestJS">
-  <img src="assets/chips/supabase.svg" height="34" alt="Supabase">
-</p>
